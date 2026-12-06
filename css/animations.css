@@ -1,0 +1,23 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(0.55rem);
+  transition: opacity 450ms ease, transform 450ms ease;
+}
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.hero-art .hero-orbit { animation: orbit-drift 9s ease-in-out infinite alternate; }
+.hero-art .hero-orbit-two { animation-delay: -4s; }
+.hero-glow { animation: glow-pulse 4s ease-in-out infinite alternate; }
+
+@keyframes orbit-drift {
+  from { transform: translate(-50%, -50%) rotate(-27deg); }
+  to { transform: translate(-50%, -50%) rotate(-20deg); }
+}
+@keyframes glow-pulse {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-art .hero-orbit, .hero-glow { animation: none; }
+}

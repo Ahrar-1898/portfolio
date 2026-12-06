@@ -1,0 +1,10 @@
+
+Requirements
+ · TXT
+# This portfolio is plain HTML + CSS + JavaScript.
+# It has no Python or Node dependencies, so nothing needs to be installed.
+#
+# To preview locally, use Python's built-in server (no pip install needed):
+#   python -m http.server 8000
+# then open http://localhost:8000
+ 
