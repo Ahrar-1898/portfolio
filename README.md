@@ -23,7 +23,6 @@ portfolio/
 │   ├── navigation.js
 │   ├── animations.js
 │   └── contact.js
-├── requirements.txt
 └── portfolio.zip
 ```
 
@@ -38,6 +37,10 @@ python -m http.server 8000
 Open <http://localhost:8000>. Stop the server with `Ctrl+C`.
 
 Use the sun/moon button in the header to switch between dark and light themes. Your selection is saved in the browser.
+
+## Deploy on Vercel
+
+This is a static HTML/CSS/JavaScript site and does not need a Python entrypoint. Set the Vercel project root to this folder (the one containing `index.html`), choose the **Other** framework preset, and leave the build command empty. If Vercel asks for an output directory, use `.`.
 
 ## Content and assets
 
